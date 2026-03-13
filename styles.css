@@ -1,0 +1,146 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Landing Page */
+
+.home{
+background:linear-gradient(135deg,#0a192f,#000000);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header{
+margin-bottom:40px;
+}
+
+h1{
+font-size:40px;
+color:#4fc3f7;
+}
+
+.card{
+background:#111;
+padding:20px;
+margin:20px auto;
+max-width:500px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.demo-btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 30px;
+background:#0a84ff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+/* App Screen */
+
+.app{
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.phone{
+background:#0a192f;
+width:320px;
+padding:20px;
+border-radius:20px;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+}
+
+.phone h2{
+margin-bottom:15px;
+}
+
+#searchBar{
+width:100%;
+padding:10px;
+border-radius:20px;
+border:none;
+margin-bottom:20px;
+background:#111;
+color:white;
+}
+
+.settings .item{
+padding:12px;
+border-bottom:1px solid #222;
+cursor:pointer;
+}
+
+.settings .item:hover{
+background:#111;
+}
+
+.hidden{
+display:none;
+}
+
+#sos{
+margin-top:20px;
+background:#111;
+padding:15px;
+border-radius:10px;
+border-left:4px solid #0a84ff;
+}
+
+.confirm{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.confirm-content{
+background:#0a192f;
+padding:25px;
+border-radius:12px;
+text-align:center;
+color:white;
+width:260px;
+}
+
+.buttons{
+margin-top:15px;
+}
+
+.buttons button{
+margin:5px;
+padding:8px 18px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.buttons button:first-child{
+background:#e53935;
+color:white;
+}
+
+.buttons button:last-child{
+background:#555;
+color:white;
+}
+
+.hidden{
+display:none;
+}

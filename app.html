@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app">
+
+<div class="phone">
+
+<h2 id="settingsTitle">Settings</h2>
+
+<input type="text" id="searchBar" placeholder="Search settings">
+
+<div class="settings">
+
+<div class="item">Network & Internet</div>
+<div class="item">Connected Devices</div>
+<div class="item">Apps</div>
+<div class="item">Notifications</div>
+<div class="item">Sound & Vibration</div>
+<div class="item">Display</div>
+<div class="item">Security & Privacy</div>
+<div class="item">Location</div>
+
+<div id="sos" class="hidden">
+
+<h3>🔒 Hidden SOS Activation</h3>
+
+<p>🔴 Recording in progress...</p>
+<p>📍 Location tracking started</p>
+<p>🎤 Audio recording started</p>
+<p>📹 Video recording started</p>
+
+</div>
+
+</div>
+
+<!-- ADD THIS PART HERE -->
+
+<div id="confirmBox" class="confirm hidden">
+
+<div class="confirm-content">
+
+<p>🚨 긴급 상황을 감지했습니다. 도움이 필요하십니까?</p>
+
+<div class="buttons">
+<button onclick="activateSOS()">Yes</button>
+<button onclick="cancelSOS()">No</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- SCRIPT MUST STAY AT BOTTOM -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
+</div>
